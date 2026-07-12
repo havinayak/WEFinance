@@ -2,6 +2,8 @@
 
 > **Your Smart AI-Driven Insurance Advisor and Personal Finance Productivity Suite.**
 
+![WEFinance-AI Dashboard](assets/wefinance_dashboard.png)
+
 WEFinance-AI is a modern web application designed to simplify personal insurance planning. Using an intelligent weighted-scoring algorithm, WEFinance-AI evaluates user demographics, income, budgets, health profiles, and family dynamics to suggest the most optimal insurance plans. It also features a fully integrated productivity suite featuring task tracking, Pomodoro focus blocks, and premium payment reminders.
 
 ---
